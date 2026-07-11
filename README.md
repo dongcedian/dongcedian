@@ -1,6 +1,6 @@
 <h3 align="center">Hi~ Thank you for coming! 👋</h3>
 
-<h2 align="center">Digital Engineer @ BYD After-Sales</h2>
+<h2 align="center">Digital Engineer</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/company-BYD-e60012" />
